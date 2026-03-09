@@ -1,0 +1,49 @@
+print("Welcome to the WhatsApp Bot Simulation")
+print("Choose a situation:")
+print("1 - University application")
+print("2 - Online shopping")
+print("3 - Travel ticket")
+print("4 - Pet care")
+print("5 - Exam registration")
+
+choice = input("Enter number (1-5): ")
+
+if choice == "1":
+    print("Bot: Have you submitted your high school certificate?")
+    ans = input("User (yes/no): ")
+    if ans == "no":
+        print("User: I haven't submitted it yet. Can I send it later?")
+    else:
+        print("Bot: Great! Your application will continue.")
+
+elif choice == "2":
+    print("User: I ordered a book 5 days ago, but it hasn't arrived.")
+    order = input("Bot: Please enter your order number: ")
+    print("User: My order number is", order + ". Please check it.")
+
+elif choice == "3":
+    print("Bot: We have buses at 9 AM and 2 PM. Which one do you prefer?")
+    bus = input("User: ")
+    if bus == "2 PM":
+        print("User: I would like the 2 PM bus, please. Thank you.")
+    else:
+        print("User: I will take the 9 AM bus.")
+
+elif choice == "4":
+    print("Bot: Have you checked its temperature and appetite?")
+    eat = input("Is your cat eating? (yes/no): ")
+    if eat == "no":
+        print("User: My cat hasn't eaten today. What should I do next?")
+    else:
+        print("Bot: Keep monitoring your cat.")
+
+elif choice == "5":
+    print("Bot: Have you paid the exam fee?")
+    pay = input("User (yes/no): ")
+    if pay == "no":
+        print("User: I haven't paid yet. Can I pay online now?")
+    else:
+        print("Bot: Your exam registration is complete.")
+
+else:
+    print("Invalid option.")
